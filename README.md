@@ -55,15 +55,15 @@ func main() {
 
 ```text
 💬 Programming Languages: 
-TypeScript               5 hrs 33 mins       █████████░░░░░░░░░░░░░░░░   34.05 % 
-Markdown                 4 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   27.08 % 
-SCSS                     2 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Python                   39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
-Bash                     34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
+TypeScript               6 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   33.28 % 
+Markdown                 5 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   27.02 % 
+SCSS                     2 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.06 % 
+Text                     59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
+Other                    46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
 ```
 
 
- Last Updated on 15/12/2026 17:59:35 UTC
+ Last Updated on 16/12/2026 10:51:24 UTC
 <!--END_SECTION:waka-->
 
 ###
