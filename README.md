@@ -78,5 +78,19 @@ Other                    1 hr 6 mins         ██░░░░░░░░░�
 
 </div>
 
+###
+
+<h3 align="center">Certifications</h3>
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/5331789c-bafb-4fc3-aa15-96f44111e4eb/public_url">
+  <img src="assets/claude-certified-architect.webp" width="110" alt="Claude Certified Architect – Foundations badge" />
+</a>
+<br/>
+<sub><b>Claude Certified Architect – Foundations</b> · Anthropic</sub>
+
+</div>
+
 
 ###
