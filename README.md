@@ -6,16 +6,17 @@
 
 Building high-performance web scrapers, monitoring tools & bots.
 
-[![Website](https://img.shields.io/badge/jakobaio.dev-000?style=flat-square&logo=safari&logoColor=white)](https://jakobaio.dev)
-&nbsp;&nbsp;
-[![GitHub](https://img.shields.io/badge/JakobAIOdev-000?style=flat-square&logo=github&logoColor=white)](https://github.com/JakobAIOdev)
-&nbsp;&nbsp;
-[![Discord](https://img.shields.io/badge/Discord-000?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/281588252765585419)
-&nbsp;&nbsp;
-![Visitors](https://komarev.com/ghpvc/?username=JakobAIOdev&style=flat-square&color=grey&label=visitors)
-
+[![Website](https://img.shields.io/badge/jakobaio.dev-000?style=flat-square&logo=safari&logoColor=white)](https://jakobaio.dev) &nbsp; [![GitHub](https://img.shields.io/badge/JakobAIOdev-000?style=flat-square&logo=github&logoColor=white)](https://github.com/JakobAIOdev) &nbsp; [![Discord](https://img.shields.io/badge/Discord-000?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/281588252765585419) &nbsp; ![Visitors](https://komarev.com/ghpvc/?username=JakobAIOdev&style=flat-square&color=grey&label=visitors)
 
 [![wakatime](https://wakatime.com/badge/user/d9d301fe-a098-42c1-a753-570d384757e4.svg)](https://wakatime.com/@d9d301fe-a098-42c1-a753-570d384757e4)
+
+<br/>
+
+<a href="https://www.credly.com/badges/5331789c-bafb-4fc3-aa15-96f44111e4eb/public_url">
+  <img src="assets/claude-certified-architect.webp" width="95" alt="Claude Certified Architect – Foundations" />
+</a>
+
+<sub><b>Claude Certified Architect – Foundations</b> · <a href="https://www.credly.com/badges/5331789c-bafb-4fc3-aa15-96f44111e4eb/public_url">Verify ↗</a></sub>
 
 </div>
 
@@ -37,7 +38,7 @@ func main() {
         Name:      "Jakob",
         Role:      "Full-Stack Developer & Automation Engineer",
         Languages: []string{"de_DE", "en_US"},
-        Focus:     []string{"Web Scraping", "Sneaker Bots", "Real-Time Monitoring", "Go", "Next.js"},
+        Focus:     []string{"Full-Stack Apps", "Automation", "Web Scraping", "Real-Time Monitoring"},
         Site:      "jakobaio.dev",
     }
 
@@ -72,25 +73,13 @@ Other                    1 hr 25 mins        ██░░░░░░░░░�
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,ts,js,py,ruby,php,cs,bash&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,nodejs,dotnet,symfony&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=docker,postgres,redis,linux,postman,selenium,figma,nest&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=symfony,php,go,py,ruby,cs,nodejs,bun&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,graphql,docker,aws,git,bash,figma&theme=dark" /><br/>
+<img src="assets/stack-extra.svg" alt="Pimcore, Payload CMS, Claude, Codex" />
 
 </div>
 
-###
-
-<h3 align="center">Certifications</h3>
-
-<div align="center">
-
-<a href="https://www.credly.com/badges/5331789c-bafb-4fc3-aa15-96f44111e4eb/public_url">
-  <img src="assets/claude-certified-architect.webp" width="110" alt="Claude Certified Architect – Foundations badge" />
-</a>
-<br/>
-<sub><b>Claude Certified Architect – Foundations</b> · Anthropic</sub>
-
-</div>
 
 
 ###
