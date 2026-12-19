@@ -43,11 +43,4 @@ jobs:
           SHOW_LINES_OF_CODE: "False"
           SHOW_LOC_CHART: "False"
 
-          BAR_STYLE: "svg"
-          BAR_COLOR: "#D97757"
-          BAR_TRACK_COLOR: "#21262D"
-          BAR_RADIUS: "6"
-          TEXT_PRIMARY_COLOR: "#E6EDF3"
-          TEXT_SECONDARY_COLOR: "#8B949E"
-
           COMMIT_MESSAGE: "chore: update wakatime stats"
