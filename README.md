@@ -54,17 +54,12 @@ func main() {
 <!--START_SECTION:waka-->
 📊 **This Week I Spent My Time On** 
 
-```text
 💬 Programming Languages: 
-Markdown                 4 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   26.68 % 
-TypeScript               3 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   22.53 % 
-SCSS                     2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.79 % 
-PHP                      1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
-Other                    1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-```
+<svg width="720" viewBox="0 0 720 140" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#E6EDF3">Markdown</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8B949E">4 hrs 15 mins</text><rect x="280" y="6" width="360" height="8" rx="6" fill="#21262D"/><rect x="280" y="6" width="93" height="8" rx="6" fill="#D97757"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8B949E">25.94%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#E6EDF3">TypeScript</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8B949E">3 hrs 35 mins</text><rect x="280" y="30" width="360" height="8" rx="6" fill="#21262D"/><rect x="280" y="30" width="79" height="8" rx="6" fill="#D97757"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8B949E">21.91%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#E6EDF3">SCSS</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#8B949E">2 hrs 2 mins</text><rect x="280" y="54" width="360" height="8" rx="6" fill="#21262D"/><rect x="280" y="54" width="45" height="8" rx="6" fill="#D97757"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#8B949E">12.44%</text><text x="0" y="88" font-family="monospace" font-size="13" fill="#E6EDF3">PHP</text><text x="170" y="88" font-family="monospace" font-size="13" fill="#8B949E">1 hr 32 mins</text><rect x="280" y="78" width="360" height="8" rx="6" fill="#21262D"/><rect x="280" y="78" width="34" height="8" rx="6" fill="#D97757"/><text x="648" y="88" font-family="monospace" font-size="12" fill="#8B949E">9.37%</text><text x="0" y="112" font-family="monospace" font-size="13" fill="#E6EDF3">Other</text><text x="170" y="112" font-family="monospace" font-size="13" fill="#8B949E">1 hr 28 mins</text><rect x="280" y="102" width="360" height="8" rx="6" fill="#21262D"/><rect x="280" y="102" width="32" height="8" rx="6" fill="#D97757"/><text x="648" y="112" font-family="monospace" font-size="12" fill="#8B949E">9.02%</text></svg>
 
 
- Last Updated on 19/12/2026 03:38:18 UTC
+
+ Last Updated on 19/12/2026 19:42:24 UTC
 <!--END_SECTION:waka-->
 
 ###
