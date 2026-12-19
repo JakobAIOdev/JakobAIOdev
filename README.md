@@ -49,23 +49,9 @@ func main() {
 
 ###
 
-<h3 align="center">Weekly Coding Activity</h3>
-
-<!--START_SECTION:waka-->
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Markdown                 4 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   25.94 % 
-TypeScript               3 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   21.91 % 
-SCSS                     2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
-PHP                      1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 % 
-Other                    1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
-```
-
-
- Last Updated on 19/12/2026 19:43:19 UTC
-<!--END_SECTION:waka-->
+<div align="center">
+  <img src="assets/wakatime.svg" alt="Coding activity this week (WakaTime)" width="100%" />
+</div>
 
 ###
 
